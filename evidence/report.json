@@ -1,0 +1,55 @@
+{
+  "rows": 5,
+  "columns": {
+    "order_id": {
+      "missing": [],
+      "types": {
+        "number": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    "units": {
+      "missing": [
+        2
+      ],
+      "types": {
+        "number": [
+          1,
+          4,
+          5
+        ],
+        "text": [
+          3
+        ]
+      }
+    },
+    "paid": {
+      "missing": [
+        5
+      ],
+      "types": {
+        "boolean": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    }
+  },
+  "missing_cells": 2,
+  "duplicates": [
+    {
+      "record": 4,
+      "first": 1
+    }
+  ],
+  "mixed_columns": [
+    "units"
+  ]
+}

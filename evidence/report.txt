@@ -1,0 +1,19 @@
+Data Quality Scout | 5 records | 3 columns
+Missing cells: 2 | Duplicate rows: 1 | Mixed columns: 1
+
+Records start at 1 after the header. Showing up to 5 per group.
+
+"order_id"
+  number (5) at records 1, 2, 3, 4, 5
+
+"units" [MIXED]
+  missing (1) at records 2
+  number (3) at records 1, 4, 5
+  text (1) at records 3
+
+"paid"
+  missing (1) at records 5
+  boolean (4) at records 1, 2, 3, 4
+
+Duplicate rows
+  Record 4 repeats record 1
